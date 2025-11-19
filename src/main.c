@@ -19,8 +19,8 @@
 static const char *TAG = "GALILEOSKY_SIM";
 
 // --- Variáveis de Simulação (Globais) ---
-float lat = -23.550520;
-float lon = -46.633308;
+float lat = -22.426900;
+float lon = -45.453000;
 float speed_val = 0; // "speed" é nome reservado em algumas libs C
 int rpm = 0;
 bool ignition = false;
